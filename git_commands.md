@@ -70,6 +70,15 @@ git config --global user.name "Your Name"
 git config --global user.email "your-email@example.com"
 ```
 
+To remove looged github account
+
+```
+1. search Credential Manager
+2. Open Windows Credentials
+3. Find an entry such as git:https://github.com , and remove it
+4. On next push it will ask for login
+```
+
 ## Learn GIT with GUI
 
 #### https://learngitbranching.js.org/
