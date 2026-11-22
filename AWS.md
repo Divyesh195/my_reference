@@ -16,11 +16,13 @@ Use Amazon Data Lifecycle Manager to automate the creation, retention, and delet
 
 ## 2. EC2
 
-### EC2 allows you to launch virtual machines. 
-EC2 is the backbone of the AWS because majority of AWS services use EC2 as their underlying servers, Eg. S3, RDS, DynamoDB, Lambada.
+EC2 allows you to launch virtual machines. EC2 is the backbone of the AWS because majority of AWS services use EC2 as their underlying servers, Eg. S3, RDS, DynamoDB, Lambada.
 
-### EC2 is highly configurable using AMIs. 
+### AMIs 
 AMI is a predefined configuration for a virtual machine, with number of CPUs, RAM, Network bandwidth, OS, etc.
+
+### EC2 spot instances
+Amazon EC2 Spot Instances let you use spare AWS compute capacity for up to a 90% discount compared to On-Demand prices. AWS can reclaim capacity with a 2-minute warning.
 
 
 ## 3. Elastic Beanstalk
@@ -48,3 +50,31 @@ Files remain available even after EC2 instances are terminated.
 ### Serverless, fully managed, MongoDB API-compatible document database service
 
  Amazon DocumentDB is compatible with MongoDB APIs and drivers so you can migrate applications, typically without application code changes or downtime.
+
+
+## 6. ElastiCache
+
+### Serverless, fully managed caching service delivering microsecond latencyperformance with full Valkey, Memcached, and Redis OSS compatibility
+
+Offers zero infrastructure management, zero downtime maintenance, and instantscaling, handling billions of requests per second across hundreds of thousandsof customers.
+
+
+## 7. AWS Aurora
+
+### Unparalleled high performance and availability at global scale for PostgreSQL, MySQL, and DSQL
+
+Aurora is a serverless, relational database service that is easy to use with zero infrastructure management, zero downtime maintenance, and instant scaling to any demand. Aurora offers 6x the throughput of PostgreSQL and MySQL, and is fully compatible with PostgreSQL and MySQL.
+
+
+## 8. Security Groups vs NACLs
+
+### NACL = Network Access Control Lists
+
+NACL acts as a virtual firewall at the subnet level. Eg. Can block a specific IP address for abuse
+
+Security groups acts as a firewall at instance level and implicitly denies all traffic. You can create only allow rules. Eg. Allow an EC2 instace on port 22 for SSH.
+
+
+## 9. AWS Cloudfonrt
+
+Amazon CloudFront is a global content delivery network (CDN) service by Amazon Web Services that caches and delivers static and dynamic web content, APIs, and video streams from edge locations closer to users
