@@ -10,6 +10,10 @@ docker ps -a
 ```
 docker stop/start [container ID]
 ```
+### Run containers again in interactive mode
+```
+docker start -ai [container name]
+```
 ### List images
 ```
 docker images
@@ -44,10 +48,6 @@ docker run -d -p27017:27017 \
 mongo
 ```
 
-### Run containers again in interactive mode
-```
-docker start -ai [container name]
-```
 ###### doesn't work everytime
 
 ### Run containers again in interactive mode (reliable method)

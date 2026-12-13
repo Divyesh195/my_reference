@@ -25,10 +25,9 @@ AMI is a predefined configuration for a virtual machine, with number of CPUs, RA
 Amazon EC2 Spot Instances let you use spare AWS compute capacity for up to a 90% discount compared to On-Demand prices. AWS can reclaim capacity with a 2-minute warning.
 
 
-## 3. Elastic Beanstalk
+## 3. Elastic Beanstalk (Platform as a Servicecloud)
 
 Deploy source code, a Dockerfile, or a container image and Elastic Beanstalk provisions the infrastructure and keeps it scaled, patched, and healthy.
-
 
 
 ## 3. EFS (Elastic File storage)
@@ -77,4 +76,51 @@ Security groups acts as a firewall at instance level and implicitly denies all t
 
 ## 9. AWS Cloudfonrt
 
-Amazon CloudFront is a global content delivery network (CDN) service by Amazon Web Services that caches and delivers static and dynamic web content, APIs, and video streams from edge locations closer to users
+Amazon CloudFront is a global content delivery network (CDN) service by Amazon Web Services that caches and delivers static and dynamic web content, APIs, and video streams from edge locations closer to users.
+
+
+## 10. Elastic Ip
+
+An AWS Elastic IP (EIP) is a static, public IPv4 address allocated to your AWS account in a specific Region that stays with your account until you release it. Unlike a standard public IPv4 address, it does not change when an EC2 instance stops and starts, and you can remap it to another instance or network interface during failures
+
+
+## 11. IAM Role vs IAM Policy
+
+Role = Provides an assumable identity. Exmaple : EC2-S3-Role
+Policy = Defines permissions. Exmaple : AmazonS3ReadOnlyAccess
+
+Policy gets attached to IAM role. One IAM Role can have multiple policies. - One managed IAM Policy can be attached to multiple roles.
+
+
+# 12. AWS Cloudformation - (Infrastructure as Code IaC)
+
+AWS CloudFormation allows you to define, provision and manage AWS infrastructure using JSON or YAML templates instead of manually creating resources through the AWS Management Console. AWS CDK (Cloud Development Kit): Define infrastructure using Python, TypeScript, Java and other your favourite programming languages.
+
+
+# 13 AWS Config - (Compliance as Code CaC)
+
+AWS Config records resource configurations, tracks configuration changes and evaluates whether resources comply with predefined or custom rules.
+
+# 14 AWS Cloudwatch 
+
+Amazon CloudWatch is a monitoring and observability service that collects, tracks and analyzes the performance and health of AWS resources and applications. Amazon CloudWatch Alarms continuously monitor AWS metrics and automatically trigger actions when specified conditions or thresholds are met.
+
+# 15 AWS SNS
+
+Amazon SNS is a fully managed messaging service that uses the Publish/Subscribe (Pub/Sub) messaging model.
+
+# 16 AWS Fargate
+
+AWS Fargate is a serverless compute engine for running containers on AWS without managing servers or EC2 clusters.
+
+# 17 AWS Cloudtrail
+
+AWS CloudTrail is an auditing, governance, security monitoring and compliance service that records user and API activity within your AWS account
+
+# 18 AWS Redshift
+
+It is a fully managed, petabyte-scale cloud data warehouse built for large-scale analytics, business intelligence, and SQL-based workloads - powering modern analytics and autonomous agentic AI workloads on your data warehouse. 
+
+# 19 AWS quicksight
+
+It is a cloud-based business intelligence (BI) tool that lets you build interactive dashboards, run ad-hoc analysis, and embed analytics into apps using natural language and AI features. Equivalent to Power BI or Tableau.
