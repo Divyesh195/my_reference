@@ -14,3 +14,11 @@
 4. Used on social media feed or product catalog
 
 ##### In 2019, Amazon the online shopping retail sutdown their last oracle database abd completed migration to DynamoDB. They had 75000 oracle databases with 75 Petabytes of data. With DynamoDB they reduced cost by 60% and latency by 40%.
+
+## ACID Transaction
+
+Property	  -    Meaning
+A – Atomicity	Either all operations succeed or none of them are applied.
+C – Consistency	The database moves from one valid state to another valid state.
+I – Isolation	Concurrent transactions do not improperly interfere with each other.
+D – Durability	Once a transaction is committed, its changes survive system failures.

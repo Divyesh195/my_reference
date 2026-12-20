@@ -2,6 +2,8 @@
 
 ## 1. EBS (Elastic Block Storage)
 
+Persistent block-level storage primarily used as virtual hard drives for EC2 instances.
+
 ### Copy EBS from one AZ to another AZ with data
 
 (1). Create a snapshot of a desired EBS volume.  (Tip :  If you can't pause writes to the volume, we recommend that you unmount the volume, from within the instance, before you create the snapshot. You can remount and resume writes once the snapshot enters the pending state.)
@@ -74,7 +76,7 @@ NACL acts as a virtual firewall at the subnet level. Eg. Can block a specific IP
 Security groups acts as a firewall at instance level and implicitly denies all traffic. You can create only allow rules. Eg. Allow an EC2 instace on port 22 for SSH.
 
 
-## 9. AWS Cloudfonrt
+## 9. AWS Cloudfonrt (CDN, caching, edge locations)
 
 Amazon CloudFront is a global content delivery network (CDN) service by Amazon Web Services that caches and delivers static and dynamic web content, APIs, and video streams from edge locations closer to users.
 
@@ -124,3 +126,71 @@ It is a fully managed, petabyte-scale cloud data warehouse built for large-scale
 # 19 AWS quicksight
 
 It is a cloud-based business intelligence (BI) tool that lets you build interactive dashboards, run ad-hoc analysis, and embed analytics into apps using natural language and AI features. Equivalent to Power BI or Tableau.
+
+# 20 AWS EC2 Auto Scaling
+
+Amazon EC2 Auto Scaling helps you maintain application availability and lets you automatically add or remove EC2 instances using scaling policies that you define.
+
+# 21 AWS Elastic load balancer
+
+Automatically spreads incoming network traffic across multiple targets—like EC2 instances, containers, IP addresses, and Lambda functions—across one or more Availability Zones
+
+# 22 AWS Trsuted Advisor
+
+Analyzes your AWS environment and recommends improvements across cost, security, performance, fault tolerance, service limits and operational excellence.
+
+# 23 AWS Support Concierge Service
+
+Provides personalized assistance with AWS billing and account-related matters rather than technical issues.
+
+# 24 Amazon Simple Queue Service - SQS - (decoupling)
+
+A managed message queuing service that enables applications to communicate asynchronously and independently.
+
+# 25 Amazon Simple Email Service - SES 
+
+A managed service for sending and receiving emails, including transactional and marketing emails.
+
+# 26 Amazon MQ
+
+A managed message broker service supporting Apache ActiveMQ and RabbitMQ.
+
+# 27 AWS Direct Connect
+
+Establishes a dedicated network connection between your on-premises infrastructure and AWS, without traversing the public internet.
+
+# 28 Amazon Cognito (Application users, sign-up, sign-in)
+
+Provides user registration, authentication and authorization for web and mobile applications. Supports social sign-in providers such as Google.
+
+# 29 Amazon Inspector (Vulnerability scanning)
+
+Automatically scans supported workloads, including EC2 instances, ECR container images and Lambda functions, for software vulnerabilities.
+
+# 30 AWS Key pairs 
+
+Connecting to EC2 instances, Public key and private key, SSH, Windows administrator password decryption
+
+# 31 AWS Access Keys
+
+Programmatic access to AWS services. Access key ID and secret access key. AWS CLI, SDK and API
+
+# 32 Amazon ECS (Elastic Container Service)
+
+A managed container orchestration service for deploying, managing and scaling containerized applications.
+
+# 33 AWS Lightsail (VPS, simple hosting, WordPress)
+
+A simplified cloud hosting service offering virtual private servers and predictable pricing. Suitable for small websites and applications.
+
+# 34. Amazon Elastic Kubernetes Service - EKS 
+
+AWS’s managed Kubernetes service for running, scaling, and operating upstream Kubernetes clusters across the cloud, on-premises, and hybrid environments.
+
+# 35. Amazon EMR (Elastic MapReduce)
+
+A managed platform for processing large datasets using frameworks such as Apache Spark and Hadoop.
+
+# 36. AWS Glue (ETL, data catalog)
+
+A serverless data integration service used to discover, prepare, transform and combine data for analytics.
